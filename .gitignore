@@ -1,0 +1,36 @@
+# SENSITIVE — NEVER COMMIT THESE
+keys/
+*.json
+cube-project/.env
+reviews-dashboard/.env
+dbt-project/.env
+.env
+
+# dbt credentials
+dbt-project/profiles.yml
+
+# NODE
+node_modules/
+**/node_modules/
+cube-project/.package-lock.json
+cube-project/.cubestore/
+
+# PYTHON
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# DBT GENERATED
+dbt-project/target/
+dbt-project/logs/
+dbt-project/dbt_packages/
+dbt-project/cd
+dbt-project/dbt
+
+# OS FILES
+.DS_Store
+Thumbs.db
+desktop.ini
