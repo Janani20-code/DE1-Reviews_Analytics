@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw_shopify
+    database: twinbirds-analytics
+    schema: raw_shopify
+    tables:
+      - name: customers
+      - name: customer_address
+      - name: orders

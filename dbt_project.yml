@@ -1,0 +1,31 @@
+name: "project2"
+version: "1.0.0"
+config-version: 2
+
+profile: "project2"
+
+model-paths:
+  - "models"   
+
+seed-paths:
+  - "seeds"   
+
+models:
+  project2:
+    +materialized: view
+
+    staging_raw_shopify:
+      +schema: "staging_raw_shopify"
+
+    mart_raw_shopify:
+      +schema: "mart_raw_shopify"
+
+seeds:
+  project2:
+    government_pincode_location_master:
+      +column_types:
+        pincode: string
+
+    iso_country_master:
+      +column_types:
+        country_code: string
